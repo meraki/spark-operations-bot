@@ -10,7 +10,7 @@ chardet==3.0.4
 ciscosparkapi==0.10.1
 ciscosparkbot==0.6.3
 click==6.7
-docutils==0.14
+docutils==0.23.1
 future==1.0.0
 gevent==23.9.0
 greenlet==0.4.12
